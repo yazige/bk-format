@@ -1,0 +1,4 @@
+interface:
+  display_name: "BK-format"
+  short_description: "按通用制度模板重排 DOCX，统一三级数字编号，支持仅装 WPS 的电脑"
+  default_prompt: "请用 $bk-format 重新排版并命名我提供的制度，按 1.、1.1、1.4.1 自动编号并更新内部引用，用本机 WPS 或 Word 复核分页后交付 DOCX。"

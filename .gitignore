@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+.venv/
+*.pdf
+*.zip
+*.docx
+*.dotx
+!assets/BK-WPS.docx
+!assets/BK.dotx
